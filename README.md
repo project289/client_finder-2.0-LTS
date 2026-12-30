@@ -67,6 +67,13 @@ Notes
 
     Only collect publicly listed contact info and follow applicable email/privacy laws (CAN-SPAM, UK GDPR/PECR, CASL).
 
-License
+How to setup
+mkdir ~/client-finder-lts
+cd ~/client-finder-lts && python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt && ([ -f .env ] || cp .env.example .env) && .venv/bin/python client_finder.py
 
-MIT License — made by project 289
+
+run command:
+
+
+~/client-finder-lts/.venv/bin/python ~/client-finder-lts/client_finder.py
+bye bye
